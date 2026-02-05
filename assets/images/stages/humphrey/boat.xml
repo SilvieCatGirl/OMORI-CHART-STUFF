@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="boat.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="boat0000" x="10" y="10" width="513" height="388" frameX="0" frameY="-20" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0001" x="10" y="10" width="513" height="388" frameX="0" frameY="-20" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0002" x="10" y="10" width="513" height="388" frameX="0" frameY="-20" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0003" x="10" y="10" width="513" height="388" frameX="0" frameY="-20" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0004" x="10" y="10" width="513" height="388" frameX="0" frameY="-20" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0005" x="10" y="10" width="513" height="388" frameX="0" frameY="-20" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0006" x="533" y="10" width="513" height="388" frameX="0" frameY="-16" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0007" x="533" y="10" width="513" height="388" frameX="0" frameY="-16" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0008" x="1056" y="10" width="513" height="388" frameX="0" frameY="-4" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0009" x="1056" y="10" width="513" height="388" frameX="0" frameY="-4" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0010" x="10" y="408" width="513" height="388" frameX="0" frameY="0" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0011" x="10" y="408" width="513" height="388" frameX="0" frameY="0" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0012" x="10" y="408" width="513" height="388" frameX="0" frameY="0" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0013" x="10" y="408" width="513" height="388" frameX="0" frameY="0" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0014" x="10" y="408" width="513" height="388" frameX="0" frameY="0" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0015" x="10" y="408" width="513" height="388" frameX="0" frameY="0" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0016" x="1056" y="10" width="513" height="388" frameX="0" frameY="-4" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0017" x="1056" y="10" width="513" height="388" frameX="0" frameY="-4" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0018" x="533" y="10" width="513" height="388" frameX="0" frameY="-16" frameWidth="513" frameHeight="408"/>
+	<SubTexture name="boat0019" x="533" y="10" width="513" height="388" frameX="0" frameY="-16" frameWidth="513" frameHeight="408"/>
+</TextureAtlas>

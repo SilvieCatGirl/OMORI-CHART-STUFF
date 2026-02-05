@@ -1,0 +1,107 @@
+Error compiling fragment shader
+ERROR: 0:54: 'non-constant global initializer (needs GL_EXT_shader_non_constant_global_initializers)' : not supported for this version or the enabled extensions 
+ERROR: 1 compilation errors.  No code generated.
+
+
+
+1: #version 100
+2: #ifdef GL_ES
+3: #ifdef GL_FRAGMENT_PRECISION_HIGH
+4: precision highp float;
+5: #else
+6: precision mediump float;
+7: #endif
+8: #endif
+9: 
+10: varying float openfl_Alphav;
+11: 		varying vec4 openfl_ColorMultiplierv;
+12: 		varying vec4 openfl_ColorOffsetv;
+13: 		varying vec2 openfl_TextureCoordv;
+14: 
+15: 		uniform bool openfl_HasColorTransform;
+16: 		uniform vec2 openfl_TextureSize;
+17: 		uniform sampler2D bitmap;
+18: 		vec4 openfl_applyColorTransform(vec4 color)
+19: 		{
+20: 			if (color.a == 0.0)
+21: 				return color;
+22: 			if (openfl_HasColorTransform)
+23: 			{
+24: 				float _tempAlpha = color.a;
+25: 				color.rgb /= _tempAlpha;
+26: 				color = openfl_ColorOffsetv + color * openfl_ColorMultiplierv;
+27: 				color.rgb = clamp(color.rgb * _tempAlpha, 0.0, 1.0);
+28: 			}
+29: 			return color * openfl_Alphav;
+30: 		}
+31: 
+32: 		uniform bool isFlixelDraw;  // TODO: Is this still needed? Apparently, yes!
+33: 		#define hasTransform isFlixelDraw
+34: 		uniform bool hasColorTransform;
+35: 		vec4 flixel_applyColorTransform(vec4 color)
+36: 		{
+37: 			if (!isFlixelDraw || color.a == 0.0)
+38: 				return color;
+39: 			if (hasColorTransform || openfl_HasColorTransform)
+40: 			{
+41: 				float _tempAlpha = color.a;
+42: 				color.rgb /= _tempAlpha;
+43: 				color = openfl_ColorOffsetv + color * openfl_ColorMultiplierv;
+44: 				color.rgb = clamp(color.rgb * _tempAlpha, 0.0, 1.0);
+45: 			}
+46: 			return color*openfl_Alphav;
+47: 		}
+48: 		vec4 flixel_texture2D(sampler2D bitmap, vec2 coord)
+49: 		{
+50: 			return flixel_applyColorTransform(texture2D(bitmap, coord));
+51: 		}
+52: 	
+53: 
+54: vec2 uv = openfl_TextureCoordv.xy;
+55: vec2 fragCoord = openfl_TextureCoordv*openfl_TextureSize;
+56: vec2 iResolution = openfl_TextureSize;
+57: uniform float iTime;
+58: #define iChannel0 bitmap
+59: #define texture flixel_texture2D
+60: #define fragColor gl_FragColor
+61: #define mainImage main
+62: 
+63: uniform float MAX_POWER;
+64: 
+65: //Inspired by http://stackoverflow.com/questions/6030814/add-fisheye-effect-to-images-at-runtime-using-opengl-es
+66: void mainImage( )//Drag mouse over rendering area
+67: {
+68: 	vec2 p = fragCoord.xy / iResolution.x;//normalized coords with some cheat
+69: 	                                                         //(assume 1:1 prop)
+70: 	float prop = iResolution.x / iResolution.y;//screen proroption
+71: 	vec2 m = vec2(0.5, 0.5 / prop);//center coords
+72: 	vec2 d = p - m;//vector from center to current fragment
+73: 	float r = sqrt(dot(d, d)); // distance of pixel from center
+74: 
+75: 	float power = MAX_POWER;
+76: 
+77: 	float bind;//radius of 1:1 effect
+78: 	if (power > 0.0) 
+79:         bind = sqrt(dot(m, m));//stick to corners
+80: 	else {if (prop < 1.0) 
+81:         bind = m.x; 
+82:     else 
+83:         bind = m.y;}//stick to borders
+84: 
+85: 	//Weird formulas
+86: 	vec2 uv;
+87: 	if (power > 0.0)//fisheye
+88: 		uv = m + normalize(d) * tan(r * power) * bind / tan( bind * power);
+89: 	else if (power < 0.0)//antifisheye
+90: 		uv = m + normalize(d) * atan(r * -power * 10.0) * bind / atan(-power * bind * 10.0);
+91: 	else uv = p;//no effect for power = 1.0
+92:         
+93:     uv.y *= prop;
+94: 
+95: 	vec3 col = texture(iChannel0, uv).rgb;
+96:     
+97:     // inverted
+98: 	//vec3 col = texture(iChannel0, vec2(uv.x, 1.0 - uv.y)).rgb;//Second part of cheat
+99: 	                                                  //for round effect, not elliptical
+100: 	fragColor = vec4(col, 1.0);
+101: }

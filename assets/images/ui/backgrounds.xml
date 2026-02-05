@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ports bg.png">
+<SubTexture name="afraid0000" x="0" y="0" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="angry0000" x="144" y="0" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="depressed0000" x="0" y="135" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="ecstatic0000" x="144" y="135" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="enraged0000" x="288" y="0" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="furious0000" x="288" y="135" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="happy0000" x="0" y="270" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="manic0000" x="144" y="270" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="miserable0000" x="288" y="270" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="neutral0000" x="432" y="0" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="sad0000" x="432" y="135" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+<SubTexture name="stressed out0000" x="432" y="270" width="144" height="135" frameX="-11" frameY="-37" frameWidth="166" frameHeight="184" />
+</TextureAtlas>

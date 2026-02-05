@@ -1,0 +1,100 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				95,
+				42
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "manic left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				50,
+				-50
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "manic down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				51
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "manic up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "manic right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-30
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "manic slashone",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				150,
+				-37
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "manic slashtwo",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "manic idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/omori-manic",
+	"position": [
+		40,
+		240
+	],
+	"healthicon": "manic_omori_icons",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"camera_position": [
+		-100,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

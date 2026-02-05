@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="door.png">
+	<!-- Created with Adobe Animate version 19.2.0.405 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="door0000" x="0" y="0" width="1208" height="862"/>
+	<SubTexture name="door0001" x="1210" y="0" width="1208" height="862"/>
+	<SubTexture name="door0002" x="2420" y="0" width="1208" height="862"/>
+	<SubTexture name="door0003" x="0" y="864" width="1208" height="862"/>
+	<SubTexture name="door0004" x="1210" y="864" width="1208" height="862"/>
+	<SubTexture name="door0005" x="2420" y="864" width="1208" height="862"/>
+	<SubTexture name="door0006" x="0" y="1728" width="1208" height="862"/>
+	<SubTexture name="door0007" x="1210" y="1728" width="1208" height="862"/>
+	<SubTexture name="door0008" x="2420" y="1728" width="1208" height="862"/>
+	<SubTexture name="door0009" x="0" y="2592" width="1208" height="862"/>
+	<SubTexture name="door0010" x="1210" y="2592" width="1208" height="862"/>
+	<SubTexture name="door0011" x="2420" y="2592" width="1208" height="862"/>
+	<SubTexture name="door0012" x="0" y="3456" width="1208" height="862"/>
+	<SubTexture name="door0013" x="1210" y="3456" width="1208" height="862"/>
+	<SubTexture name="door0014" x="2420" y="3456" width="1208" height="862"/>
+	<SubTexture name="door0015" x="2420" y="3456" width="1208" height="862"/>
+	<SubTexture name="door0016" x="0" y="4320" width="1208" height="862"/>
+	<SubTexture name="door0017" x="0" y="4320" width="1208" height="862"/>
+	<SubTexture name="door0018" x="0" y="4320" width="1208" height="862"/>
+</TextureAtlas>

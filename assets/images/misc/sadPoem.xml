@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="heal.png">
+	<!-- i literally wrote this by hand because this used to use the grid function [stahl] -->
+	<!-- use this for 192x192 template -->
+	<SubTexture name="play0000" x="0"   y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/> <!-- initial 0,1,2,3,4,5 -->
+	<SubTexture name="play0001" x="192" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0002" x="384" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0003" x="576" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0004" x="768" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0005" x="0"   y="192" width="192" height="192" frameWidth="192" frameHeight="192"/> 
+	<SubTexture name="play0006" x="192" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/> <!-- loop 6,7,8,9,10,11,12 -->
+	<SubTexture name="play0007" x="384" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0008" x="576" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0009" x="768" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0010" x="0"   y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0011" x="192" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0012" x="384" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0013" x="192" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/> <!-- loop2 6,7,8,9,10,11,12 -->
+	<SubTexture name="play0014" x="384" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0015" x="576" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0016" x="768" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0017" x="0"   y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0018" x="192" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0019" x="384" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0020" x="192" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/> <!-- loop3 6,7,8,9,10,11,12 -->
+	<SubTexture name="play0021" x="384" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0022" x="576" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0023" x="768" y="192" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0024" x="0"   y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0025" x="192" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0026" x="384" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0027" x="0"   y="192" width="192" height="192" frameWidth="192" frameHeight="192"/> <!-- end 5,4,3,2,1,0 -->
+	<SubTexture name="play0028" x="768" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0029" x="576" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0030" x="384" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0031" x="192" y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0032" x="0"   y="0"   width="192" height="192" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0033" x="768" y="384" width="192" height="192" frameWidth="192" frameHeight="192"/> <!-- empty frame 14 -->
+</TextureAtlas>

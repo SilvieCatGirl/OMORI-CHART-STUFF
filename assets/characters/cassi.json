@@ -1,0 +1,122 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "cassi idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-26
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "cassi down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				24,
+				5
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "cassi left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				131,
+				105
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "cassi up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				151,
+				29
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "cassi right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				280,
+				160
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 30,
+			"name": "cassi miss right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				110,
+				20
+			],
+			"loop": false,
+			"fps": 30,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "cassi miss left"
+		},
+		{
+			"offsets": [
+				30,
+				0
+			],
+			"loop": false,
+			"fps": 30,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "cassi miss down"
+		},
+		{
+			"offsets": [
+				20,
+				30
+			],
+			"loop": false,
+			"fps": 30,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "cassi miss up"
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/cassi",
+	"position": [
+		190,
+		250
+	],
+	"healthicon": "cassi",
+	"flip_x": true,
+	"healthbar_colors": [
+		163,
+		67,
+		171
+	],
+	"camera_position": [
+		220,
+		-130
+	],
+	"sing_duration": 6.1,
+	"scale": 1.7
+}

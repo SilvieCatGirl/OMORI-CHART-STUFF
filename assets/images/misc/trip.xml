@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="trip.png">
+	<!-- i literally wrote this by hand because this used to use the grid function [stahl] -->
+	<SubTexture name="play0000" x="0"   y="0" width="192" height="192" frameX="-170" frameY="10"   frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0001" x="192" y="0" width="384" height="192" frameX="-160" frameY="0"   frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0002" x="576" y="0" width="192" height="192" frameX="-150" frameY="35"  frameWidth="384" frameHeight="192"/>
+	<SubTexture name="play0003" x="768" y="0" width="192" height="192" frameX="-130" frameY="100" frameWidth="192" frameHeight="192"/>
+	<SubTexture name="play0004" x="0" y="0" width="10" height="10" frameX="0" frameY="0" frameWidth="10" frameHeight="10"/>
+</TextureAtlas>

@@ -1,0 +1,32 @@
+{
+	"storyName": "welcome to white space",
+	"difficulties": "Hikki",
+	"hideFreeplay": true,
+	"weekBackground": "whitespace-animated",
+	"freeplayColor": [
+		255,
+		255,
+		255
+	],
+	"weekBefore": "week1",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"omori",
+		"bf",
+		"gf"
+	],
+	"songs": [
+		[
+			"altercation",
+			"manic_omori_icons",
+			[
+				255,
+				255,
+				255
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "omo1",
+	"hiddenUntilUnlocked": false
+}

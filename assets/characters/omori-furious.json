@@ -1,0 +1,122 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "furious idle"
+		},
+		{
+			"offsets": [
+				30,
+				-22
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "furious left note"
+		},
+		{
+			"offsets": [
+				43,
+				-99
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "furious down note"
+		},
+		{
+			"offsets": [
+				51,
+				13
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "furious up note"
+		},
+		{
+			"offsets": [
+				-48,
+				-88
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "furious right note"
+		},
+		{
+			"offsets": [
+				-40,
+				-97
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "furious rightglitch"
+		},
+		{
+			"offsets": [
+				44,
+				-31
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"loop": false,
+			"name": "furious leftglitch"
+		},
+		{
+			"offsets": [
+				46,
+				-108
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "furious downglitch"
+		},
+		{
+			"offsets": [
+				62,
+				3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "furious upglitch"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/omori-furious",
+	"position": [
+		20,
+		150
+	],
+	"healthicon": "omori-furious",
+	"flip_x": false,
+	"healthbar_colors": [
+		40,
+		40,
+		40
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker https://www.codeandweb.com/texturepacker -->
+<!-- $TexturePacker:SmartUpdate:df01f888f7abe8103a64cabf5c2472fa:68a1a5b05e11f83a4767bb896245caf4:441ad7bd938a51a2e55d63b4e33565b0$ -->
+<TextureAtlas imagePath="funnyman.png" width="1846" height="1886">
+    <SubTexture name="down" x="0" y="0" width="500" height="495"/>
+    <SubTexture name="idle" x="0" y="1166" width="257" height="672"/>
+    <SubTexture name="left" x="0" y="575" width="606" height="582"/>
+    <SubTexture name="missdown" x="500" y="0" width="459" height="516"/>
+    <SubTexture name="missleft" x="1259" y="575" width="587" height="591"/>
+    <SubTexture name="missright" x="606" y="575" width="653" height="582"/>
+    <SubTexture name="missup" x="257" y="1166" width="691" height="707"/>
+    <SubTexture name="right" x="959" y="0" width="663" height="575"/>
+    <SubTexture name="up" x="948" y="1166" width="720" height="720"/>
+</TextureAtlas>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker https://www.codeandweb.com/texturepacker -->
+<!-- $TexturePacker:SmartUpdate:06afac7b30b5f08e8b9afb3b9d79b5b8:d679e283dd8a98291b78c066595d77ae:684b3aac70579817ede621a9e27b9dfb$ -->
+<TextureAtlas imagePath="rena.png" width="747" height="1474">
+    <SubTexture name="down" x="311" y="473" width="315" height="488"/>
+    <SubTexture name="left" x="312" y="0" width="386" height="473"/>
+    <SubTexture name="neutral1" x="0" y="961" width="249" height="513"/>
+    <SubTexture name="neutral2" x="249" y="961" width="249" height="513"/>
+    <SubTexture name="neutral3" x="498" y="961" width="249" height="513"/>
+    <SubTexture name="right" x="0" y="473" width="311" height="482"/>
+    <SubTexture name="up" x="0" y="0" width="312" height="459"/>
+</TextureAtlas>

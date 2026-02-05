@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker https://www.codeandweb.com/texturepacker -->
+<!-- $TexturePacker:SmartUpdate:ac7771891d2178b8c9324ad677f9f25b:f7cfa668cc96c0193ded5682d8e32ff1:b94514800047704fab5d65ca642145b0$ -->
+<TextureAtlas imagePath="cassi.png" width="1654" height="993">
+    <SubTexture name="cassi miss down" x="634" y="0" width="358" height="427"/>
+    <SubTexture name="cassi miss left" x="307" y="0" width="327" height="424"/>
+    <SubTexture name="cassi miss right" x="410" y="451" width="640" height="480"/>
+    <SubTexture name="cassi miss up" x="0" y="0" width="307" height="393"/>
+    <SubTexture name="cassi down" x="0" y="451" width="205" height="465"/>
+    <SubTexture name="cassi idle" x="205" y="451" width="205" height="465"/>
+    <SubTexture name="cassi left" x="1402" y="0" width="252" height="451"/>
+    <SubTexture name="cassi right" x="992" y="0" width="410" height="450"/>
+    <SubTexture name="cassi up" x="1050" y="451" width="370" height="542"/>
+</TextureAtlas>

@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="strangersomething.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="strangersomething down0000" x="10" y="10" width="841" height="716" frameX="0" frameY="-17" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0001" x="861" y="10" width="841" height="716" frameX="0" frameY="-17" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0002" x="1712" y="10" width="841" height="723" frameX="0" frameY="-12" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0003" x="2563" y="10" width="841" height="723" frameX="0" frameY="-12" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0004" x="3414" y="10" width="841" height="719" frameX="0" frameY="0" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0005" x="4265" y="10" width="841" height="719" frameX="0" frameY="0" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0006" x="5116" y="10" width="840" height="718" frameX="-1" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0007" x="5966" y="10" width="840" height="718" frameX="-1" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0008" x="6816" y="10" width="841" height="718" frameX="0" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0009" x="10" y="743" width="841" height="718" frameX="0" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0010" x="861" y="743" width="841" height="718" frameX="0" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0011" x="1712" y="743" width="841" height="718" frameX="0" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0012" x="2563" y="743" width="841" height="718" frameX="0" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething down0013" x="3414" y="743" width="841" height="718" frameX="0" frameY="-3" frameWidth="841" frameHeight="735"/>
+	<SubTexture name="strangersomething idle0000" x="4265" y="743" width="794" height="814" frameX="0" frameY="-2" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0001" x="5069" y="743" width="794" height="814" frameX="0" frameY="-2" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0002" x="5873" y="743" width="793" height="815" frameX="0" frameY="0" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0003" x="6676" y="743" width="793" height="815" frameX="0" frameY="0" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0004" x="10" y="1568" width="794" height="792" frameX="0" frameY="-23" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0005" x="814" y="1568" width="794" height="792" frameX="0" frameY="-23" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0006" x="1618" y="1568" width="792" height="797" frameX="-1" frameY="-18" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0007" x="2420" y="1568" width="792" height="797" frameX="-1" frameY="-18" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0008" x="3222" y="1568" width="794" height="796" frameX="0" frameY="-19" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0009" x="4026" y="1568" width="794" height="796" frameX="0" frameY="-19" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0010" x="4830" y="1568" width="793" height="796" frameX="0" frameY="-19" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0011" x="5633" y="1568" width="793" height="796" frameX="0" frameY="-19" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0012" x="6436" y="1568" width="794" height="796" frameX="0" frameY="-19" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething idle0013" x="7240" y="1568" width="794" height="796" frameX="0" frameY="-19" frameWidth="794" frameHeight="816"/>
+	<SubTexture name="strangersomething left0000" x="10" y="2375" width="813" height="762" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0001" x="833" y="2375" width="813" height="762" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0002" x="1656" y="2375" width="813" height="759" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0003" x="2479" y="2375" width="813" height="759" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0004" x="3302" y="2375" width="812" height="775" frameX="-1" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0005" x="4124" y="2375" width="812" height="775" frameX="-1" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0006" x="4946" y="2375" width="811" height="774" frameX="-2" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0007" x="5767" y="2375" width="811" height="774" frameX="-2" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0008" x="6588" y="2375" width="813" height="774" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0009" x="10" y="3160" width="813" height="774" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0010" x="833" y="3160" width="813" height="774" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0011" x="1656" y="3160" width="813" height="774" frameX="0" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0012" x="2479" y="3160" width="812" height="774" frameX="-1" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething left0013" x="3301" y="3160" width="812" height="774" frameX="-1" frameY="0" frameWidth="813" frameHeight="775"/>
+	<SubTexture name="strangersomething right0000" x="4123" y="3160" width="821" height="766"/>
+	<SubTexture name="strangersomething right0001" x="4954" y="3160" width="821" height="766"/>
+	<SubTexture name="strangersomething right0002" x="5785" y="3160" width="820" height="764" frameX="0" frameY="-2" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0003" x="6615" y="3160" width="820" height="764" frameX="0" frameY="-2" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0004" x="10" y="3944" width="819" height="747" frameX="-1" frameY="-19" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0005" x="839" y="3944" width="819" height="747" frameX="-1" frameY="-19" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0006" x="1668" y="3944" width="819" height="766" frameX="-1" frameY="0" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0007" x="2497" y="3944" width="819" height="766" frameX="-1" frameY="0" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0008" x="3326" y="3944" width="821" height="763" frameX="0" frameY="-3" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0009" x="4157" y="3944" width="821" height="763" frameX="0" frameY="-3" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0010" x="4988" y="3944" width="820" height="763" frameX="0" frameY="-3" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0011" x="5818" y="3944" width="820" height="763" frameX="0" frameY="-3" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0012" x="6648" y="3944" width="819" height="763" frameX="-1" frameY="-3" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething right0013" x="10" y="4720" width="819" height="763" frameX="-1" frameY="-3" frameWidth="821" frameHeight="766"/>
+	<SubTexture name="strangersomething up0000" x="839" y="4720" width="767" height="814" frameX="0" frameY="0" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0001" x="1616" y="4720" width="767" height="814" frameX="0" frameY="0" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0002" x="2393" y="4720" width="766" height="810" frameX="-1" frameY="-3" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0003" x="3169" y="4720" width="766" height="810" frameX="-1" frameY="-3" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0004" x="3945" y="4720" width="766" height="823" frameX="-1" frameY="-3" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0005" x="4721" y="4720" width="766" height="823" frameX="-1" frameY="-3" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0006" x="5497" y="4720" width="766" height="818" frameX="-1" frameY="-5" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0007" x="6273" y="4720" width="766" height="818" frameX="-1" frameY="-5" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0008" x="7049" y="4720" width="767" height="819" frameX="0" frameY="-4" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0009" x="10" y="5553" width="767" height="819" frameX="0" frameY="-4" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0010" x="787" y="5553" width="766" height="819" frameX="-1" frameY="-4" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0011" x="1563" y="5553" width="766" height="819" frameX="-1" frameY="-4" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0012" x="2339" y="5553" width="766" height="819" frameX="-1" frameY="-4" frameWidth="767" frameHeight="826"/>
+	<SubTexture name="strangersomething up0013" x="3115" y="5553" width="766" height="819" frameX="-1" frameY="-4" frameWidth="767" frameHeight="826"/>
+</TextureAtlas>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="waterback.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="waterback0000" x="10" y="10" width="1973" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0001" x="10" y="10" width="1973" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0002" x="10" y="10" width="1973" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0003" x="10" y="221" width="1972" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0004" x="10" y="221" width="1972" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0005" x="10" y="221" width="1972" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0006" x="10" y="432" width="1972" height="202" frameX="-1" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0007" x="10" y="432" width="1972" height="202" frameX="-1" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0008" x="10" y="432" width="1972" height="202" frameX="-1" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0009" x="10" y="644" width="1972" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0010" x="10" y="644" width="1972" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+	<SubTexture name="waterback0011" x="10" y="644" width="1972" height="201" frameX="0" frameY="0" frameWidth="1973" frameHeight="202"/>
+</TextureAtlas>

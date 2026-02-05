@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "stranger idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				110,
+				-26
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "stranger left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				13,
+				-84
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "stranger down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				61
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "stranger up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				44,
+				-21
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "stranger right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/stranger",
+	"position": [
+		20,
+		70
+	],
+	"healthicon": "stranger",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

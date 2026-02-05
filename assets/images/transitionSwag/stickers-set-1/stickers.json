@@ -1,0 +1,10 @@
+{
+  "name": "stickers-set-1",
+  "artist": "PhantomArcade3K",
+  "stickers": {
+    "shitposts": ["Yurilogo", "gay-omori", "Nightmare_animatronic", "kel"]
+  },
+  "stickerPacks": {
+    "all": ["shitposts"]
+  }
+}

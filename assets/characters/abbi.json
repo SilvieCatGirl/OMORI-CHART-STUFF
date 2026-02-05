@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Abbi Idle"
+		},
+		{
+			"offsets": [
+				90,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Abbi Left"
+		},
+		{
+			"offsets": [
+				-90,
+				-85
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Abbi Down"
+		},
+		{
+			"offsets": [
+				10,
+				55
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Abbi Right"
+		},
+		{
+			"offsets": [
+				0,
+				30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Abbi Up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/abbi",
+	"position": [
+		20,
+		100
+	],
+	"healthicon": "abbi",
+	"flip_x": false,
+	"healthbar_colors": [
+		175,
+		175,
+		175
+	],
+	"camera_position": [
+		10,
+		80
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

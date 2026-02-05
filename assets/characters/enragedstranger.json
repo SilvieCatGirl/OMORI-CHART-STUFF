@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				79,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "angrystranger idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				87,
+				-43
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "angrystranger left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				113,
+				-84
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "angrystranger down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				65,
+				31
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "angrystranger up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				84,
+				-31
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "angrystranger right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/enragedstranger",
+	"position": [
+		-30,
+		-160
+	],
+	"healthicon": "stranger-enraged",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

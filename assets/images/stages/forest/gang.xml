@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gang.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="gang0000" x="10" y="10" width="332" height="281" frameX="0" frameY="-7" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0001" x="10" y="10" width="332" height="281" frameX="0" frameY="-7" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0002" x="352" y="10" width="327" height="283" frameX="-3" frameY="-5" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0003" x="352" y="10" width="327" height="283" frameX="-3" frameY="-5" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0004" x="689" y="10" width="324" height="285" frameX="-5" frameY="-2" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0005" x="689" y="10" width="324" height="285" frameX="-5" frameY="-2" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0006" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0007" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0008" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0009" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0010" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0011" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0012" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0013" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+	<SubTexture name="gang0014" x="10" y="305" width="322" height="287" frameX="-6" frameY="0" frameWidth="332" frameHeight="288"/>
+</TextureAtlas>

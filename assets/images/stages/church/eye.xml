@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="eye.png">
+	<!-- Created with Adobe Animate version 19.2.0.405 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<!-- i made first frame just random empty space lol -->
+	<SubTexture name="something0000" x="90" y="110" width="20" height="100"/>
+	<SubTexture name="something0001" x="0" y="0" width="25" height="101" frameX="-2" frameY="0" frameWidth="29" frameHeight="101"/>
+	<SubTexture name="something0002" x="27" y="0" width="23" height="99" frameX="-3" frameY="-1" frameWidth="29" frameHeight="101"/>
+	<SubTexture name="something0003" x="52" y="0" width="23" height="99" frameX="-3" frameY="-1" frameWidth="29" frameHeight="101"/>
+	<SubTexture name="something0004" x="77" y="0" width="23" height="99" frameX="-3" frameY="-1" frameWidth="29" frameHeight="101"/>
+	<SubTexture name="something0005" x="102" y="0" width="23" height="99" frameX="-3" frameY="-1" frameWidth="29" frameHeight="101"/>
+	<SubTexture name="something0006" x="0" y="103" width="25" height="99" frameX="-2" frameY="-1" frameWidth="29" frameHeight="101"/>
+	<SubTexture name="something0007" x="27" y="103" width="29" height="101"/>
+</TextureAtlas>

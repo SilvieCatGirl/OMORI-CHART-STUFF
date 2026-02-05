@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with TexturePacker https://www.codeandweb.com/texturepacker -->
+<!-- $TexturePacker:SmartUpdate:b06cd66fce1b70181112e848de056bb5:4e4c52f4555283c0a50dd0398d639284:2aae9b9a3fa90773a84b7efd92069618$ -->
+<TextureAtlas imagePath="background goons.png" width="1108" height="516">
+    <SubTexture name="background goons left" x="0" y="0" width="554" height="516"/>
+    <SubTexture name="background goons right" x="554" y="0" width="554" height="516"/>
+</TextureAtlas>

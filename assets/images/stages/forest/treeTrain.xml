@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="treeTrain.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="treeTrain0000" x="10" y="10" width="512" height="303"/>
+	<SubTexture name="treeTrain0001" x="10" y="10" width="512" height="303"/>
+	<SubTexture name="treeTrain0002" x="10" y="323" width="512" height="293" frameX="0" frameY="0" frameWidth="512" frameHeight="303"/>
+	<SubTexture name="treeTrain0003" x="10" y="323" width="512" height="293" frameX="0" frameY="0" frameWidth="512" frameHeight="303"/>
+	<SubTexture name="treeTrain0004" x="10" y="626" width="512" height="292" frameX="0" frameY="0" frameWidth="512" frameHeight="303"/>
+	<SubTexture name="treeTrain0005" x="10" y="626" width="512" height="292" frameX="0" frameY="0" frameWidth="512" frameHeight="303"/>
+</TextureAtlas>

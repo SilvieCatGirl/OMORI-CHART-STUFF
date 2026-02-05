@@ -1,0 +1,6 @@
+idle 0 0
+singUP 0 57
+singRIGHT 0 -29
+singLEFT 5 0
+singDOWN 0 -214
+intro 26 104

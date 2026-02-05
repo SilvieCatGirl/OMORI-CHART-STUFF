@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ABBI-happy.png">
+	<!-- Created with Adobe Animate version 21.0.7.42652 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Abbi Down0000" x="0" y="0" width="559" height="721" frameX="0" frameY="-14" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0001" x="0" y="0" width="559" height="721" frameX="0" frameY="-14" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0002" x="559" y="0" width="562" height="721" frameX="0" frameY="-14" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0003" x="559" y="0" width="562" height="721" frameX="0" frameY="-14" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0004" x="1121" y="0" width="502" height="734" frameX="-13" frameY="0" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0005" x="1121" y="0" width="502" height="734" frameX="-13" frameY="0" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0006" x="1623" y="0" width="497" height="734" frameX="-7" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0007" x="1623" y="0" width="497" height="734" frameX="-7" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0008" x="2120" y="0" width="498" height="733" frameX="-6" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0009" x="2120" y="0" width="498" height="733" frameX="-6" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0010" x="2120" y="0" width="498" height="733" frameX="-6" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0011" x="2120" y="0" width="498" height="733" frameX="-6" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0012" x="2120" y="0" width="498" height="733" frameX="-6" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Down0013" x="2120" y="0" width="498" height="733" frameX="-6" frameY="-1" frameWidth="562" frameHeight="735"/>
+	<SubTexture name="Abbi Idle0000" x="2618" y="0" width="557" height="823" frameX="0" frameY="-17" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0001" x="2618" y="0" width="557" height="823" frameX="0" frameY="-17" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0002" x="3175" y="0" width="548" height="824" frameX="-2" frameY="-17" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0003" x="3175" y="0" width="548" height="824" frameX="-2" frameY="-17" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0004" x="0" y="824" width="507" height="840" frameX="-20" frameY="0" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0005" x="0" y="824" width="507" height="840" frameX="-20" frameY="0" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0006" x="507" y="824" width="505" height="838" frameX="-15" frameY="-1" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0007" x="507" y="824" width="505" height="838" frameX="-15" frameY="-1" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0008" x="1012" y="824" width="505" height="837" frameX="-13" frameY="-2" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0009" x="1012" y="824" width="505" height="837" frameX="-13" frameY="-2" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0010" x="1012" y="824" width="505" height="837" frameX="-13" frameY="-2" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0011" x="1012" y="824" width="505" height="837" frameX="-13" frameY="-2" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0012" x="1012" y="824" width="505" height="837" frameX="-13" frameY="-2" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Idle0013" x="1012" y="824" width="505" height="837" frameX="-13" frameY="-2" frameWidth="557" frameHeight="841"/>
+	<SubTexture name="Abbi Left0000" x="1517" y="824" width="515" height="830" frameX="0" frameY="-15" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0001" x="1517" y="824" width="515" height="830" frameX="0" frameY="-15" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0002" x="2032" y="824" width="511" height="828" frameX="-4" frameY="-17" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0003" x="2032" y="824" width="511" height="828" frameX="-4" frameY="-17" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0004" x="2543" y="824" width="496" height="839" frameX="-37" frameY="-5" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0005" x="2543" y="824" width="496" height="839" frameX="-37" frameY="-5" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0006" x="3039" y="824" width="493" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0007" x="3039" y="824" width="493" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0008" x="3532" y="824" width="494" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0009" x="3532" y="824" width="494" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0010" x="3532" y="824" width="494" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0011" x="3532" y="824" width="494" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0012" x="3532" y="824" width="494" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Left0013" x="3532" y="824" width="494" height="844" frameX="-42" frameY="0" frameWidth="536" frameHeight="845"/>
+	<SubTexture name="Abbi Right0000" x="0" y="1668" width="548" height="839" frameX="-25" frameY="-61" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0001" x="0" y="1668" width="548" height="839" frameX="-25" frameY="-61" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0002" x="548" y="1668" width="543" height="858" frameX="-25" frameY="-42" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0003" x="548" y="1668" width="543" height="858" frameX="-25" frameY="-42" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0004" x="1091" y="1668" width="530" height="896" frameX="-3" frameY="-3" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0005" x="1091" y="1668" width="530" height="896" frameX="-3" frameY="-3" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0006" x="1621" y="1668" width="527" height="898" frameX="-1" frameY="-1" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0007" x="1621" y="1668" width="527" height="898" frameX="-1" frameY="-1" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0008" x="2148" y="1668" width="526" height="899" frameX="0" frameY="0" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0009" x="2148" y="1668" width="526" height="899" frameX="0" frameY="0" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0010" x="2148" y="1668" width="526" height="899" frameX="0" frameY="0" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0011" x="2148" y="1668" width="526" height="899" frameX="0" frameY="0" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0012" x="2148" y="1668" width="526" height="899" frameX="0" frameY="0" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Right0013" x="2148" y="1668" width="526" height="899" frameX="0" frameY="0" frameWidth="573" frameHeight="900"/>
+	<SubTexture name="Abbi Up0000" x="2674" y="1668" width="640" height="862"/>
+	<SubTexture name="Abbi Up0001" x="2674" y="1668" width="640" height="862"/>
+	<SubTexture name="Abbi Up0002" x="3314" y="1668" width="636" height="850" frameX="-3" frameY="-12" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0003" x="3314" y="1668" width="636" height="850" frameX="-3" frameY="-12" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0004" x="0" y="2567" width="599" height="822" frameX="-23" frameY="-40" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0005" x="0" y="2567" width="599" height="822" frameX="-23" frameY="-40" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0006" x="599" y="2567" width="600" height="823" frameX="-19" frameY="-38" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0007" x="599" y="2567" width="600" height="823" frameX="-19" frameY="-38" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0008" x="1199" y="2567" width="600" height="826" frameX="-19" frameY="-35" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0009" x="1199" y="2567" width="600" height="826" frameX="-19" frameY="-35" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0010" x="1199" y="2567" width="600" height="826" frameX="-19" frameY="-35" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0011" x="1199" y="2567" width="600" height="826" frameX="-19" frameY="-35" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0012" x="1199" y="2567" width="600" height="826" frameX="-19" frameY="-35" frameWidth="640" frameHeight="862"/>
+	<SubTexture name="Abbi Up0013" x="1199" y="2567" width="600" height="826" frameX="-19" frameY="-35" frameWidth="640" frameHeight="862"/>
+</TextureAtlas>

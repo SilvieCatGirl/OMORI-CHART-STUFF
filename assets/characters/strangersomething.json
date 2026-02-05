@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				80,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "strangersomething idle"
+		},
+		{
+			"offsets": [
+				87,
+				-43
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "strangersomething left"
+		},
+		{
+			"offsets": [
+				93,
+				-84
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "strangersomething down"
+		},
+		{
+			"offsets": [
+				65,
+				31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "strangersomething up"
+		},
+		{
+			"offsets": [
+				84,
+				-31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "strangersomething right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/strangersomething",
+	"position": [
+		-30,
+		-160
+	],
+	"healthicon": "stranger",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

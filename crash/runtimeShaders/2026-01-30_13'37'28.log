@@ -1,0 +1,148 @@
+Error compiling fragment shader
+ERROR: 0:130: '<' :  wrong operand types: no operation '<' exists that takes a left-hand operand of type ' temp mediump int' and a right operand of type ' global highp float' (or there is no acceptable conversion)
+ERROR: 0:130: '' : compilation terminated 
+ERROR: 2 compilation errors.  No code generated.
+
+
+
+1: #version 100
+2: #ifdef GL_ES
+3: #ifdef GL_FRAGMENT_PRECISION_HIGH
+4: precision highp float;
+5: #else
+6: precision mediump float;
+7: #endif
+8: #endif
+9: 
+10: varying float openfl_Alphav;
+11: 		varying vec4 openfl_ColorMultiplierv;
+12: 		varying vec4 openfl_ColorOffsetv;
+13: 		varying vec2 openfl_TextureCoordv;
+14: 
+15: 		uniform bool openfl_HasColorTransform;
+16: 		uniform vec2 openfl_TextureSize;
+17: 		uniform sampler2D bitmap;
+18: 		vec4 openfl_applyColorTransform(vec4 color)
+19: 		{
+20: 			if (color.a == 0.0)
+21: 				return color;
+22: 			if (openfl_HasColorTransform)
+23: 			{
+24: 				float _tempAlpha = color.a;
+25: 				color.rgb /= _tempAlpha;
+26: 				color = openfl_ColorOffsetv + color * openfl_ColorMultiplierv;
+27: 				color.rgb = clamp(color.rgb * _tempAlpha, 0.0, 1.0);
+28: 			}
+29: 			return color * openfl_Alphav;
+30: 		}
+31: 
+32: 		uniform bool isFlixelDraw;  // TODO: Is this still needed? Apparently, yes!
+33: 		#define hasTransform isFlixelDraw
+34: 		uniform bool hasColorTransform;
+35: 		vec4 flixel_applyColorTransform(vec4 color)
+36: 		{
+37: 			if (!isFlixelDraw || color.a == 0.0)
+38: 				return color;
+39: 			if (hasColorTransform || openfl_HasColorTransform)
+40: 			{
+41: 				float _tempAlpha = color.a;
+42: 				color.rgb /= _tempAlpha;
+43: 				color = openfl_ColorOffsetv + color * openfl_ColorMultiplierv;
+44: 				color.rgb = clamp(color.rgb * _tempAlpha, 0.0, 1.0);
+45: 			}
+46: 			return color*openfl_Alphav;
+47: 		}
+48: 		vec4 flixel_texture2D(sampler2D bitmap, vec2 coord)
+49: 		{
+50: 			return flixel_applyColorTransform(texture2D(bitmap, coord));
+51: 		}
+52: 	
+53: 
+54: 
+55: 
+56: 
+57: 
+58: //https://github.com/jamieowen/glsl-blend !!!!
+59: 
+60: float blendOverlay(float base, float blend) {
+61: 	return base<0.5?(2.0*base*blend):(1.0-2.0*(1.0-base)*(1.0-blend));
+62: }
+63: 
+64: vec3 blendOverlay(vec3 base, vec3 blend) {
+65: 	return vec3(blendOverlay(base.r,blend.r),blendOverlay(base.g,blend.g),blendOverlay(base.b,blend.b));
+66: }
+67: 
+68: vec3 blendOverlay(vec3 base, vec3 blend, float opacity) {
+69: 	return (blendOverlay(base, blend) * opacity + base * (1.0 - opacity));
+70: }
+71: 
+72: float blendColorDodge(float base, float blend) {
+73: 	return (blend==1.0)?blend:min(base/(1.0-blend),1.0);
+74: }
+75: 
+76: vec3 blendColorDodge(vec3 base, vec3 blend) {
+77: 	return vec3(blendColorDodge(base.r,blend.r),blendColorDodge(base.g,blend.g),blendColorDodge(base.b,blend.b));
+78: }
+79: 
+80: vec3 blendColorDodge(vec3 base, vec3 blend, float opacity) {
+81: 	return (blendColorDodge(base, blend) * opacity + base * (1.0 - opacity));
+82: }
+83: 
+84: float blendLighten(float base, float blend) {
+85: 	return max(blend,base);
+86: }
+87: vec3 blendLighten(vec3 base, vec3 blend) {
+88: 	return vec3(blendLighten(base.r,blend.r),blendLighten(base.g,blend.g),blendLighten(base.b,blend.b));
+89: }
+90: vec3 blendLighten(vec3 base, vec3 blend, float opacity) {
+91: 	return (blendLighten(base, blend) * opacity + base * (1.0 - opacity));
+92: }
+93: 
+94: vec3 blendMultiply(vec3 base, vec3 blend) {
+95: 	return base*blend;
+96: }
+97: vec3 blendMultiply(vec3 base, vec3 blend, float opacity) {
+98: 	return (blendMultiply(base, blend) * opacity + base * (1.0 - opacity));
+99: }
+100: 
+101: float inv(float val)
+102: {
+103:     return (0.0 - val) + 1.0;
+104: }
+105: 
+106: 
+107: //Shader by TheZoroForce240
+108: 
+109: uniform vec4 overlayColor;
+110: uniform vec4 satinColor; //not proper satin but yea still works
+111: uniform vec4 innerShadowColor;
+112: uniform float innerShadowAngle;
+113: uniform float innerShadowDistance;
+114: 
+115: float SAMPLEDIST = 5.0;
+116: 		
+117: void main()
+118: {	
+119:     vec2 uv = openfl_TextureCoordv.xy;
+120:     vec4 spritecolor = flixel_texture2D(bitmap, uv);    
+121:     vec2 resFactor = 1.0 / openfl_TextureSize.xy;
+122: 
+123:     
+124:     spritecolor.rgb = blendMultiply(spritecolor.rgb, satinColor.rgb, satinColor.a); //apply satin (but no blur)
+125: 
+126:     //inner shadow
+127:     float offsetX = cos(innerShadowAngle);
+128:     float offsetY = sin(innerShadowAngle);
+129:     vec2 distMult = (innerShadowDistance*resFactor) / SAMPLEDIST;
+130:     for (int i = 0; i < SAMPLEDIST; i++) //sample nearby pixels to see if theyre transparent, multiply blend by inverse alpha to brighten the edge pixels
+131:     {
+132:         //make sure to use texture2D instead of flixel_texture2D so alpha doesnt effect it
+133:         vec4 col = texture2D(bitmap, uv + vec2(offsetX * (distMult.x * i), offsetY * (distMult.y * i)));
+134:         spritecolor.rgb = blendColorDodge(spritecolor.rgb, innerShadowColor.rgb, innerShadowColor.a * inv(col.a)); //mult by the inverse alpha so it blends from the outside
+135:     }
+136: 
+137:     spritecolor.rgb = blendLighten(spritecolor.rgb, overlayColor.rgb, overlayColor.a); //apply overlay
+138: 
+139:     
+140:     gl_FragColor = spritecolor * spritecolor.a;
+141: }

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="mewoSticky.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="0" y="0" width="481" height="268"/>
+	<SubTexture name="idle0001" x="0" y="0" width="481" height="268"/>
+	<SubTexture name="idle0002" x="0" y="268" width="481" height="268"/>
+	<SubTexture name="idle0003" x="0" y="268" width="481" height="268"/>
+	<SubTexture name="idle0004" x="0" y="536" width="481" height="268"/>
+	<SubTexture name="idle0005" x="0" y="536" width="481" height="268"/>
+	<SubTexture name="idle0006" x="0" y="804" width="481" height="268"/>
+	<SubTexture name="idle0007" x="0" y="804" width="481" height="268"/>
+	<SubTexture name="idle0008" x="0" y="1072" width="481" height="268"/>
+	<SubTexture name="idle0009" x="0" y="1072" width="481" height="268"/>
+	<SubTexture name="idle0010" x="0" y="1340" width="481" height="268"/>
+	<SubTexture name="idle0011" x="0" y="1340" width="481" height="268"/>
+	<SubTexture name="idle0012" x="0" y="1608" width="481" height="268"/>
+	<SubTexture name="idle0013" x="0" y="1608" width="481" height="268"/>
+	<SubTexture name="idle0014" x="0" y="1876" width="481" height="268"/>
+	<SubTexture name="idle0015" x="0" y="1876" width="481" height="268"/>
+	<SubTexture name="idle0016" x="0" y="2144" width="481" height="268"/>
+	<SubTexture name="idle0017" x="0" y="2144" width="481" height="268"/>
+	<SubTexture name="idle0018" x="0" y="2412" width="481" height="268"/>
+	<SubTexture name="idle0019" x="0" y="2412" width="481" height="268"/>
+	<SubTexture name="idle0020" x="0" y="2680" width="481" height="268"/>
+	<SubTexture name="idle0021" x="0" y="2680" width="481" height="268"/>
+	<SubTexture name="idle0022" x="0" y="2948" width="481" height="268"/>
+	<SubTexture name="idle0023" x="0" y="2948" width="481" height="268"/>
+	<SubTexture name="idle0024" x="0" y="3216" width="481" height="268"/>
+	<SubTexture name="idle0025" x="0" y="3216" width="481" height="268"/>
+	<SubTexture name="idle0026" x="0" y="3484" width="481" height="268"/>
+	<SubTexture name="idle0027" x="0" y="3484" width="481" height="268"/>
+	<SubTexture name="idle0028" x="0" y="3752" width="481" height="268"/>
+	<SubTexture name="idle0029" x="0" y="3752" width="481" height="268"/>
+</TextureAtlas>

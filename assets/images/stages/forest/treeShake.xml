@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="treeShake.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="treeShake0000" x="10" y="10" width="637" height="641"/>
+	<SubTexture name="treeShake0001" x="657" y="10" width="636" height="641" frameX="0" frameY="0" frameWidth="637" frameHeight="641"/>
+	<SubTexture name="treeShake0002" x="1303" y="10" width="629" height="640" frameX="-2" frameY="-1" frameWidth="637" frameHeight="641"/>
+</TextureAtlas>
