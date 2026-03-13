@@ -8,7 +8,7 @@ function onEvent(name, value1, value2, value3)
         lyricNumber4 = lyricNumber -3
         makeLuaText(lyricNumber, '', screenWidth, 0, 500)
         addLuaText(lyricNumber)
-	setObjectCamera('lyricNumber', 'camOTHER')
+	setObjectCamera(lyricNumber, 'camOTHER')
         setTextSize(lyricNumber, value2)
         setTextString(lyricNumber, value1)
         setTextColor(lyricNumber, 'FFFFFF')

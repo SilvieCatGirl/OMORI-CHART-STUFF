@@ -1,10 +1,13 @@
 {
   "name": "stickers-set-1",
-  "artist": "PhantomArcade3K",
+  "artist": "PhantomArcade3K, ???",
   "stickers": {
-    "shitposts": ["Yurilogo", "gay-omori", "Nightmare_animatronic", "kel"]
+    "bf": ["bfSticker1", "bfSticker2", "bfSticker3"],
+    "gf": ["gfSticker1", "gfSticker2", "gfSticker3"],
+    "silvie": ["silvieSticker1", "silvieSticker2", "silvieSticker3"],
+    "ari": ["ariSticker1", "ariSticker2", "ariSticker3"]
   },
   "stickerPacks": {
-    "all": ["shitposts"]
+    "all": ["silvie"]
   }
 }

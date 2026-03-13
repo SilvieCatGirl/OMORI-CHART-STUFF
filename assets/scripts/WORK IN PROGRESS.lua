@@ -1,0 +1,10 @@
+function onCreate(name, value1, value2, value3)
+        makeLuaText('lyricNumber', '', screenWidth, 0, 25)
+        addLuaText('lyricNumber')
+	setObjectCamera('lyricNumber', 'camOTHER')
+        setTextSize('lyricNumber', 28)
+        setTextString('lyricNumber', 'THIS IS A WORK IN PROGRESS, NOTHING IS FINAL.\nHELP IS NEEDED ASWELL.')
+        setTextColor('lyricNumber', 'FFFFFF')
+	setTextFont('lyricNumber', 'PhantomMuff Full Letters 1-1-5.ttf')
+        setProperty('lyricNumber.alpha', 0.15)
+end

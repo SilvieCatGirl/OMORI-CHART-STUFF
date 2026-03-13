@@ -6,15 +6,8 @@ function onEvent(name, value1, value2)
 end
 
 function onBeatHit()
-	if curBeat % 2 == 0 then
-		setProperty('camHUD.angle', v1*12)
-		setProperty('camHUD.y', v1*5)
-		doTweenAngle('hudTween', 'camHUD', 0, 0.5, 'backOut')
-		doTweenY('hudY', 'camHUD', 0, 0.5, 'backOut')
-	else
-		setProperty('camHUD.angle', v1*-12)
+	if curBeat % 1 == 0 then
 		setProperty('camHUD.y', v1*-5)
-		doTweenAngle('hudTween', 'camHUD', 0, 0.5, 'backOut')
-		doTweenY('hudY', 'camHUD', 0, 0.5, 'backOut')
+		doTweenY('hudY', 'camHUD', 0, 0.15, 'linear')
 	end
 end

@@ -1,6 +1,13 @@
+local pWidth, pHeight, pOffsetX, pOffsetY
 function onCreate()
 	
-	local zoomOffset = 2
+	--local zoomOffset = 2
+
+	makeLuaSprite('EVILFLOOR', 'stages/whitespace/EVILFLOOR', -650, 600);
+	setScrollFactor('EVILFLOOR', 1, 1);
+	scaleObject('EVILFLOOR', 1.1, 1.1);
+	addLuaSprite('EVILFLOOR', false);
+
 	makeLuaSprite('bgWhite', 'stages/alterspace/bgWhite', -800, -400);
 	setScrollFactor('bgWhite', 0, 0);
 	

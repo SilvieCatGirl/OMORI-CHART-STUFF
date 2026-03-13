@@ -8,7 +8,7 @@ function onCreateNote(I:Note) {
 function goodNoteHit(note) {
 	if (note.noAnimation || note.noteType != _noteHeyName) return;
 	final char = note.gfNote && gf != null ? gf : boyfriend;
-	final animCheck:String = char == gf ? 'cheer' : 'hey';
+	final animCheck:String = char == gf ? 'cheer' : 'cheer';
 	if (char.hasAnimation(animCheck))
 	{
 		char.playAnim(animCheck, true);

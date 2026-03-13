@@ -1,0 +1,44 @@
+Uncaught Error: The object does not have the property "y"
+
+- (flixel/tweens/misc/VarTween.hx:99) - VarTween.setStartValues()
+- (flixel/tweens/misc/VarTween.hx:55) - VarTween.update()
+- (flixel/tweens/FlxTween.hx:1263) - FlxTweenManager.update()
+- (flixel/FlxGame.hx:786) - FlxGame.update()
+- (flixel/FlxGame.hx:718) - FlxGame.step()
+- (flixel/FlxGame.hx:597) - FlxGame.onEnterFrame()
+- (game/Main.hx:536) - Main.onEnterFrame()
+- (openfl/events/EventDispatcher.hx:426) - EventDispatcher.__dispatchEvent()
+- (openfl/display/DisplayObject.hx:1408) - DisplayObject.__dispatch()
+
+==========================================
+
+User: Silvie
+Platform: Microsoft Windows 11 Home 10.0.26200
+Driver info:
+  OpenGL Vendor: ATI Technologies Inc.
+  Version: 4.6.0 Compatibility Profile Context 26.1.1.260108
+  Renderer: AMD Radeon RX 6700S
+  GLSL: 4.60
+Flixel Current State: game.states.playstate.PlayState
+Git hash: -
+
+==========================================
+
+Haxe Libralies:
+flixel: 5.6.2
+flixel-addons: 3.2.3
+flixel-ui: 2.6.1
+flxanimate: git(https://github.com/Redar13/flxanimate/)
+haxe: 4.3.6
+haxeui-core: 1.7.0
+haxeui-openfl: 1.7.0
+hscript-improved: git(https://github.com/HaxeFoundation/hscript)
+hxdiscord_rpc: 1.3.0
+hxvlc: 2.2.5
+lime: 8.1.3
+linc_luajit: git(https://github.com/superpowers04/linc_luajit)
+openfl: 9.3.4
+thx.semver: 0.2.2
+
+==========================================
+Please report this error to the Redar13 in Discord (@redar13)
